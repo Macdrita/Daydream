@@ -1,0 +1,47 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#game-container {
+  position: relative;
+}
+
+#stats {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 20px;
+  gap: 15px;
+}
+
+#health-bar {
+  width: 250px;
+  height: 25px;
+  background: #555;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#health-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, #f00, #ff0);
+  transition: width 0.3s;
+}
+
+#message {
+  position: absolute;
+  top: 300px;
+  left: 150px;
+  color: yellow;
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 2px 2px black;
+}
